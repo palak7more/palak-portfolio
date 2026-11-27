@@ -36,7 +36,8 @@ export default function RootLayout({
       lang="en"
       className={`${fredoka.variable} ${nunito.variable} ${jetbrains.variable}`}
     >
-      <body>{children}</body>
+      {/* suppressHydrationWarning: browser extensions (like ColorZilla) add attributes to <body>; ignore that */}
+      <body suppressHydrationWarning>{children}</body>
     </html>
   );
 }
