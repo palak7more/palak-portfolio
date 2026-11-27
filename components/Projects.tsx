@@ -109,7 +109,7 @@ export default function Projects() {
               if (e.key === "ArrowRight") go(1);
               if (e.key === "ArrowLeft") go(-1);
             }}
-            className={`flex gap-7 px-[max(6vw,18px)] pt-4 pb-10 focus-visible:outline-none ${
+            className={`flex gap-5 sm:gap-7 px-[max(6vw,18px)] pt-4 pb-10 focus-visible:outline-none ${
               pinned
                 ? "w-max will-change-transform"
                 : "overflow-x-auto snap-x snap-mandatory scroll-px-[max(6vw,18px)] [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
@@ -120,7 +120,7 @@ export default function Projects() {
             ))}
 
             {/* the friendly "more coming" card at the end */}
-            <article className="snap-start shrink-0 w-[min(390px,80vw)] min-h-[380px] rounded-[30px] p-7 flex flex-col justify-center gap-3 bg-white/70 border-[3px] border-dashed border-ink/20">
+            <article className="snap-start shrink-0 w-[min(390px,82vw)] min-h-[340px] sm:min-h-[380px] rounded-[26px] sm:rounded-[30px] p-6 sm:p-7 flex flex-col justify-center gap-3 bg-white/70 border-[3px] border-dashed border-ink/20">
               <p className="font-mono text-[13px] font-semibold opacity-65">{projects.length} rows returned</p>
               <h3 className="font-display font-bold text-4xl">More cooking…</h3>
               <p>New projects are always in progress. Follow along on GitHub.</p>

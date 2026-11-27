@@ -5,6 +5,7 @@ import { useActiveSection, type SectionId } from "@/lib/useActiveSection";
 // 1️⃣ Describe what ONE link looks like (TypeScript)
 type NavLink = {
   label: string;
+  short?: string; // shorter label for small phones
   id: SectionId;
 };
 
@@ -12,7 +13,7 @@ type NavLink = {
 const links: NavLink[] = [
   { label: "About", id: "about" },
   { label: "Skills", id: "skills" },
-  { label: "Experience", id: "experience" },
+  { label: "Experience", short: "Work", id: "experience" },
   { label: "Projects", id: "projects" },
   { label: "Contact", id: "contact" },
 ];
@@ -24,7 +25,7 @@ export default function Navbar() {
   return (
     <nav
       aria-label="Sections"
-      className="fixed top-4 left-1/2 -translate-x-1/2 z-30 flex items-center gap-1 p-1.5 rounded-full bg-white/80 backdrop-blur-md shadow-lg shadow-ink/20 max-w-[calc(100vw-20px)] overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
+      className="fixed top-3 left-2 right-2 sm:top-4 sm:left-1/2 sm:right-auto sm:-translate-x-1/2 z-30 flex items-center justify-between sm:justify-start gap-0.5 sm:gap-1 p-1 sm:p-1.5 rounded-full bg-white/80 backdrop-blur-md shadow-lg shadow-ink/20 overflow-x-auto [scrollbar-width:none] [&::-webkit-scrollbar]:hidden"
     >
       <a href="#top" className="hidden sm:block font-display font-bold text-lg px-3 whitespace-nowrap">
         Palak ✦
@@ -37,11 +38,12 @@ export default function Navbar() {
             key={link.id}
             href={`#${link.id}`}
             aria-current={isActive ? "true" : undefined}
-            className={`px-4 py-2.5 rounded-full text-sm font-bold whitespace-nowrap transition duration-300 ${
+            className={`flex-1 sm:flex-none text-center px-2 sm:px-4 py-2.5 rounded-full text-[12.5px] sm:text-sm font-bold whitespace-nowrap transition duration-300 ${
               isActive ? "bg-ink text-white" : "text-dim hover:text-ink hover:bg-[#efe9ff]"
             }`}
           >
-            {link.label}
+            <span className="sm:hidden">{link.short ?? link.label}</span>
+            <span className="hidden sm:inline">{link.label}</span>
           </a>
         );
       })}

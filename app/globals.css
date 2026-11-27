@@ -58,6 +58,8 @@ body {
 html {
   scroll-behavior: smooth;
   scroll-padding-top: 90px;
+  -webkit-tap-highlight-color: transparent; /* no grey flash when tapping on phones */
+  -webkit-text-size-adjust: 100%;
 }
 
 /* ♿ Be kind to people who get dizzy from motion */

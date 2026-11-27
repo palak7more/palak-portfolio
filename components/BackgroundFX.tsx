@@ -162,7 +162,7 @@ export default function BackgroundFX() {
             ref={(el) => {
               stickerRefs.current[i] = el;
             }}
-            className="absolute top-0 will-change-transform"
+            className={`absolute top-0 will-change-transform ${i % 2 ? "hidden sm:block" : ""}`}
             style={{ left: `${s.x}%` }}
           >
             <div className="animate-bob" style={{ animationDuration: `${5 + (i % 5)}s`, animationDelay: `${-i * 0.7}s` }}>

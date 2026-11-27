@@ -13,18 +13,18 @@ export default function Hero() {
   return (
     <header
       id="top"
-      className="min-h-screen max-w-[1320px] mx-auto px-[max(6vw,18px)] pt-32 pb-16 grid gap-12 items-center md:grid-cols-[1.25fr_0.9fr]"
+      className="min-h-screen max-w-[1320px] mx-auto px-[max(6vw,18px)] pt-24 sm:pt-32 pb-12 sm:pb-16 grid gap-10 sm:gap-12 items-center md:grid-cols-[1.25fr_0.9fr]"
     >
       {/* LEFT: terminal + text */}
       <div>
         <Terminal />
 
-        <h1 className="font-display font-bold text-[clamp(46px,8vw,104px)] leading-none mt-8 mb-3">
+        <h1 className="font-display font-bold text-[clamp(46px,8vw,104px)] leading-none mt-7 sm:mt-8 mb-3">
           Hi, I&apos;m{" "}
           <span className="inline-block text-grape animate-wave origin-[70%_80%]">Palak</span>
         </h1>
 
-        <p className="text-lg md:text-xl text-dim max-w-xl">
+        <p className="text-base sm:text-lg md:text-xl text-dim max-w-xl">
           An aspiring backend developer who likes turning messy, everyday problems into tidy software.
         </p>
 
@@ -36,14 +36,14 @@ export default function Hero() {
       </div>
 
       {/* RIGHT: photo blob + floating tags */}
-      <div className="relative justify-self-center w-[min(460px,78vw)] aspect-square order-first md:order-none">
-        <div className="absolute inset-0 overflow-hidden border-8 border-white bg-white shadow-2xl shadow-grape/50 animate-morph">
+      <div className="relative justify-self-center w-[min(460px,70vw)] aspect-square order-first md:order-none">
+        <div className="absolute inset-0 overflow-hidden border-[6px] sm:border-8 border-white bg-white shadow-2xl shadow-grape/50 animate-morph">
           <Image
             src="/palak.jpg"
             alt="Portrait of Palak More"
             fill
             priority
-            sizes="(max-width: 768px) 78vw, 460px"
+            sizes="(max-width: 768px) 70vw, 460px"
             className="object-cover"
           />
         </div>
@@ -51,7 +51,7 @@ export default function Hero() {
         {tags.map((tag) => (
           <span
             key={tag.text}
-            className={`absolute ${tag.position} ${tag.color} ${tag.speed} bg-white px-3.5 py-2 rounded-full font-bold text-sm whitespace-nowrap shadow-lg shadow-ink/20 animate-bob`}
+            className={`absolute ${tag.position} ${tag.color} ${tag.speed} bg-white px-2.5 sm:px-3.5 py-1.5 sm:py-2 rounded-full font-bold text-xs sm:text-sm whitespace-nowrap shadow-lg shadow-ink/20 animate-bob`}
           >
             {tag.text}
           </span>

@@ -1,4 +1,4 @@
-import type { Metadata } from "next";
+import type { Metadata, Viewport } from "next";
 import { Fredoka, Nunito, JetBrains_Mono } from "next/font/google";
 import "./globals.css";
 
@@ -25,6 +25,11 @@ const jetbrains = JetBrains_Mono({
 export const metadata: Metadata = {
   title: "Palak More — Portfolio",
   description: "Aspiring backend developer · Software Development student at TCET",
+};
+
+// 📱 colour of the phone's browser bar
+export const viewport: Viewport = {
+  themeColor: "#efe9ff",
 };
 
 // 3️⃣ The frame around every page

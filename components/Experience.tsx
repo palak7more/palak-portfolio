@@ -8,7 +8,7 @@ export default function Experience() {
       <div className="space-y-6">
         {experience.map((job, i) => (
           <Reveal key={job.company + job.start} delay={150 + i * 100}>
-            <article className="relative bg-white/80 rounded-3xl p-6 md:p-9 shadow-xl shadow-ink/10 overflow-hidden">
+            <article className="relative bg-white/80 rounded-3xl p-5 sm:p-6 md:p-9 shadow-xl shadow-ink/10 overflow-hidden">
               {/* coloured strip on the left */}
               <span className="absolute left-0 top-0 bottom-0 w-1.5 bg-gradient-to-b from-grape to-bubblegum" />
 
@@ -23,7 +23,7 @@ export default function Experience() {
                 {job.role} <span className="text-grape">@ {job.company}</span>
               </h3>
 
-              <ul className="list-disc pl-5 space-y-2 text-[17px] leading-relaxed marker:text-grape">
+              <ul className="list-disc pl-5 space-y-2 text-[15px] sm:text-[17px] leading-relaxed marker:text-grape">
                 {job.points.map((point) => (
                   <li key={point}>{point}</li>
                 ))}

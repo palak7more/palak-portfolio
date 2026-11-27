@@ -17,7 +17,7 @@ export default function Contact() {
     <Section id="contact" command="$ curl /contact → response" title="Let's talk!">
       <div className="grid gap-10 items-start md:grid-cols-[1.1fr_0.9fr]">
         <Reveal delay={150}>
-          <pre className="font-mono text-[13px] md:text-[15px] leading-8 bg-term text-[#efeaff] rounded-3xl p-6 md:p-7 overflow-x-auto shadow-2xl shadow-ink/30">
+          <pre className="font-mono text-[11.5px] sm:text-[13px] md:text-[15px] leading-7 sm:leading-8 bg-term text-[#efeaff] rounded-3xl p-6 md:p-7 overflow-x-auto shadow-2xl shadow-ink/30">
             <span>{"{"}</span>
             {"\n"}
             {rows.map((row, i) => (
@@ -42,7 +42,7 @@ export default function Contact() {
 
         <Reveal delay={250}>
           <div className="space-y-5">
-            <p className="text-lg md:text-xl leading-relaxed">
+            <p className="text-base sm:text-lg md:text-xl leading-relaxed">
               I&apos;m looking for <strong>software engineering and backend internships</strong>. If you
               have a role, a project or just want to say hi, my inbox is open 💌
             </p>

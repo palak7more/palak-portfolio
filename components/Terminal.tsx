@@ -6,7 +6,7 @@ import { useEffect, useState } from "react";
 const lines = [
   { command: true, text: "whoami", color: "text-[#efeaff]" },
   { command: false, text: "aspiring backend developer", color: "text-[#c9c2ef]" },
-  { command: false, text: "software development student @ TCET", color: "text-[#c9c2ef]" },
+  { command: false, text: "B.Voc student @ TCET", color: "text-[#c9c2ef]" },
   { command: true, text: "echo $MOOD", color: "text-[#efeaff]" },
   { command: false, text: "curious, caffeinated, ready to build ✦", color: "text-[#ffd66b]" },
 ];
@@ -53,11 +53,11 @@ export default function Terminal() {
 
       {/* screen readers get the full text right away */}
       <p className="sr-only">
-        whoami: aspiring backend developer, software development student at TCET. Mood: curious,
+        whoami: aspiring backend developer, B.Voc Software Development student at TCET. Mood: curious,
         caffeinated, ready to build.
       </p>
 
-      <div aria-hidden="true" className="p-6 md:p-8 font-mono text-[13px] md:text-[15px] leading-7 min-h-[210px]">
+      <div aria-hidden="true" className="p-5 sm:p-6 md:p-8 font-mono text-[12.5px] sm:text-[13px] md:text-[15px] leading-6 sm:leading-7 min-h-[180px] sm:min-h-[210px]">
         {lines.map((line, i) => {
           if (count < starts[i] && i > 0) return null; // not reached yet
           const shown = line.text.slice(0, Math.max(0, count - starts[i]));

@@ -27,7 +27,7 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
     <article
       onMouseMove={tilt}
       onMouseLeave={reset}
-      className="snap-start shrink-0 w-[min(390px,80vw)] min-h-[380px] rounded-[30px] p-7 flex flex-col gap-3 shadow-2xl shadow-ink/25 transition-[transform,box-shadow] duration-200 ease-out hover:shadow-ink/40 will-change-transform"
+      className="snap-start shrink-0 w-[min(390px,82vw)] min-h-[340px] sm:min-h-[380px] rounded-[26px] sm:rounded-[30px] p-6 sm:p-7 flex flex-col gap-3 shadow-2xl shadow-ink/25 transition-[transform,box-shadow] duration-200 ease-out hover:shadow-ink/40 will-change-transform"
       style={{ backgroundColor: project.color }}
     >
       {/* top row: number + sparkle */}
@@ -52,7 +52,7 @@ export default function ProjectCard({ project, index }: ProjectCardProps) {
       <h3 className="font-display font-bold text-[clamp(28px,3vw,38px)] leading-[1.05]">
         {project.title}
       </h3>
-      <p className="text-base leading-relaxed">{project.description}</p>
+      <p className="text-[15px] sm:text-base leading-relaxed">{project.description}</p>
 
       {/* tags stick to the bottom thanks to mt-auto */}
       <div className="flex flex-wrap gap-1.5 mt-auto">

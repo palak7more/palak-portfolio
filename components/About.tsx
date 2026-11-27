@@ -16,7 +16,7 @@ export default function About() {
       <div className="grid gap-10 items-start md:grid-cols-[0.9fr_1.1fr]">
         {/* LEFT: request headers card */}
         <Reveal delay={150}>
-          <div className="font-mono text-sm leading-8 bg-white/80 rounded-3xl p-6 shadow-xl shadow-ink/10 overflow-x-auto">
+          <div className="font-mono text-[12.5px] sm:text-sm leading-7 sm:leading-8 bg-white/80 rounded-3xl p-5 sm:p-6 shadow-xl shadow-ink/10 overflow-x-auto">
             <p className="whitespace-nowrap">
               <span className="text-bubblegum font-semibold">GET</span> /palak-more HTTP/1.1
             </p>
@@ -30,7 +30,7 @@ export default function About() {
 
         {/* RIGHT: about text */}
         <Reveal delay={250}>
-          <div className="space-y-5 text-lg md:text-[19px] leading-relaxed">
+          <div className="space-y-4 sm:space-y-5 text-base sm:text-lg md:text-[19px] leading-relaxed">
             <p>
               I&apos;m a B.Voc Software Development student at{" "}
               <strong>Thakur College of Engineering &amp; Technology</strong> who enjoys building
